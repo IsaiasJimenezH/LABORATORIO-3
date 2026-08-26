@@ -1,0 +1,21 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Configuración del proyecto
+pyproject.toml
+
+# PyCharm
+.idea/
+*.iml
+
+# Visual Studio Code
+.vscode/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+
+# Archivos de macOS
+.DS_Store
